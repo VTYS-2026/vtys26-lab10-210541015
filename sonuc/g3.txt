@@ -1,0 +1,10 @@
+CSV Sorgu Sonucu: 556274325 │ (556.27 million) │
+CSV Sorgu Süresi: 0.589404 s
+CSV Dosya Boyutu:
+CSV Sorgu Sonucu: 556274325
+CSV Sorgu Süresi: 0.205 s
+CSV Dosya Boyutu: 147M
+
+Parquet Sorgu Sonucu: 556274325
+Parquet Sorgu Süresi: 0.011 s
+Parquet Dosya Boyutu: 33M

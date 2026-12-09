@@ -1,0 +1,17 @@
+   sehir    | toplam_gelir 
+------------+--------------
+ Elazığ     |    100863540
+ Erzurum    |     96696590
+ Malatya    |     69606685
+ İzmir      |     69403635
+ Ankara     |     59776390
+ İstanbul   |     55333885
+ Gaziantep  |     53863975
+ Diyarbakır |     50729625
+(8 rows)
+
+Time: 411.776 ms
+
+Yorum: DuckDB bu sorguyu milisaniyeler içinde tamamlarken PostgreSQL'in çok daha uzun sürede sürdüğü görülmektedir.
+Bu durum PostgreSQ'in kötübir veri tabanı olduğu anlamına gelmez.
+DuckDB sütun yönelimli OLAP motorudur.Milyonlarca satırlık veri setlerinde DuckDB de çalışılmasını bu Lab10 da görülmüştür.

@@ -1,0 +1,18 @@
+Satır Sayısı: 4541015
+
+SUMMARIZE ziyaretler Çıktısı:
+┌─────────────┬─────────────┬────────────┬────────────┬─────────┬─────────┬─────────┬─────────────────┐
+│ column_name │ column_type │    min     │    max     │   q50   │   q75   │  count  │ null_percentage │
+│   varchar   │   varchar   │  varchar   │  varchar   │ varchar │ varchar │  int64  │  decimal(9,2)   │
+├─────────────┼─────────────┼────────────┼────────────┼─────────┼─────────┼─────────┼─────────────────┤
+│ giris_id    │ BIGINT      │ 1          │ 4541015    │ 2279685 │ 3405571 │ 4541015 │            0.00 │
+│ sube_id     │ BIGINT      │ 1          │ 80         │ 24      │ 41      │ 4541015 │            0.00 │
+│ uye_id      │ BIGINT      │ 1          │ 14983      │ 7492    │ 11236   │ 4541015 │            0.00 │
+│ tarih       │ DATE        │ 2023-01-01 │ 2025-12-31 │ 2024-07-02 │ 2025-04-01 │ 4541015 │            0.00 │
+│ sure_dk     │ SMALLINT    │ 10         │ 179        │ 94      │ 137     │ 4541015 │            0.00 │
+│ gelir       │ BIGINT      │ 0          │ 245        │ 122     │ 185     │ 4541015 │            0.00 │
+└─────────────┴─────────────┴────────────┴────────────┴─────────┴─────────┴─────────┴─────────────────┘
+
+Gözlemler:
+1. Sütun Aralıkları: Tabloda toplam 4.541.015 satır bulunmakta ve hiçbir sütunda eksik (NULL) veri yer almamaktadır. sube_id 1-80, uye_id 1-14983, ziyaret süresi (sure_dk) 10-179 dakika ve gelir sütunu 0-245 aralığında değerler almaktadır.
+2. Tarih Kapsamı: tarih sütunu 2023-01-01 ile 2025-12-31 tarihleri arasında ve 2023,2024 ve 2025 arasını kapsamaktadır.
